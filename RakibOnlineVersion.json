@@ -4,22 +4,22 @@
   "force_update": false,
   "download_url": "https://github.com/mdalam1n/ai-agent-bot/releases/download/Internetupdate/RakibOnline-latest.apk",
   "changelog_bn": [
-    "• Payable Summary: নির্বাচিত মাসের মোট বিলেই সীমাবদ্ধ (সকল মাস/বছরে কার্যকর)
-• Monthly Log Due View: পূর্ণাঙ্গ বকেয়া তালিকা ও মোট বকেয়া প্রদর্শন
-• DUE SMS Hold: টাচে কনফার্মেশন পপআপ ও ১ সেকেন্ড হোল্ডে SMS সেন্ড
-• Paid SMS Footer: শেষে ইংরেজি "Rakib Online" যুক্ত
-• Log Icon Long-Press: লং প্রেসে সরাসরি 1-Month Payment Log ওপেন
-• Calendar Monthly Cards: মাস-বছর হেডার ট্যাপে মাসের সব লগ কার্ডে প্রদর্শন
-• GitHub Speed Test: GitHub লিংক থেকে ফ্রেশ ডাউনলোডে স্পিড যাচাই
-• Direct Monitoring Popup: ট্যাপে সরাসরি Monitoring Status (24h) পপআপ ওপেন
-• Clean Customer Name: নামের পাশের সংখ্যা (1, 2, 3...) অটো রিমুভ
-• White Notification Titles: নোটিফিকেশন টাইটেলের রঙ সাদা করা হয়েছে
-• Control Panel Speed Tile: Quick Settings টাইল থেকে সরাসরি স্পিড টেস্ট
-• Stop/Pause Alignment: Stop/Pause বাটন ডান সাইডে স্থানান্তর
-• Notification Swipe: ডানে সোয়াইপ নিষ্ক্রিয়, বামে সোয়াইপে ডিলিট
-• Operator Profile Photo: ছবি বাছাই, অনলাইন সেভ ও প্রোফাইলে প্রদর্শন
-• Top Avatar & Banking QR: প্রোফাইল ছবি (ট্যাপে মেনু, লং প্রেসে QR), RAKIB থেকে সব প্রোফাইলে QR সচল
-• 5-Min Auto-Remove Seen: দেখা নোটিফিকেশন ৫ মিনিট পর অটো রিমুভ",
-    "আগের কয়েকটি বাগ ফিক্স করা হয়েছে"
+    "• Payable Summary: নির্বাচিত মাসের মোট বিলেই সীমাবদ্ধ (সকল মাস/বছরে কার্যকর)",
+    "• Monthly Log Due View: পূর্ণাঙ্গ বকেয়া তালিকা ও মোট বকেয়া প্রদর্শন",
+    "• DUE SMS Hold: টাচে কনফার্মেশন পপআপ ও ১ সেকেন্ড হোল্ডে SMS সেন্ড",
+    "• Paid SMS Footer: শেষে ইংরেজি \"Rakib Online\" যুক্ত",
+    "• Log Icon Long-Press: লং প্রেসে সরাসরি 1-Month Payment Log ওপেন",
+    "• Calendar Monthly Cards: মাস-বছর হেডার ট্যাপে মাসের সব লগ কার্ডে প্রদর্শন",
+    "• GitHub Speed Test: GitHub লিংক থেকে ফ্রেশ ডাউনলোডে স্পিড যাচাই",
+    "• Direct Monitoring Popup: ট্যাপে সরাসরি Monitoring Status (24h) পপআপ ওপেন",
+    "• Clean Customer Name: নামের পাশের সংখ্যা (1, 2, 3...) অটো রিমুভ",
+    "• White Notification Titles: নোটিফিকেশন টাইটেলের রঙ সাদা করা হয়েছে",
+    "• Control Panel Speed Tile: Quick Settings টাইল থেকে সরাসরি স্পিড টেস্ট",
+    "• Stop/Pause Alignment: Stop/Pause বাটন ডান সাইডে স্থানান্তর",
+    "• Notification Swipe: ডানে সোয়াইপ নিষ্ক্রিয়, বামে সোয়াইপে ডিলিট",
+    "• Operator Profile Photo: ছবি বাছাই, অনলাইন সেভ ও প্রোফাইলে প্রদর্শন",
+    "• Top Avatar & Banking QR: প্রোফাইল ছবি (ট্যাপে মেনু, লং প্রেসে QR), RAKIB থেকে সব প্রোফাইলে QR সচল",
+    "• 5-Min Auto-Remove Seen: দেখা নোটিফিকেশন ৫ মিনিট পর অটো রিমুভ",
+    "• আগের কয়েকটি বাগ ফিক্স করা হয়েছে"
   ]
 }
