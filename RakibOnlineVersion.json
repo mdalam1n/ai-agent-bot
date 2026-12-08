@@ -4,18 +4,14 @@
   "force_update": false,
   "download_url": "https://github.com/mdalam1n/ai-agent-bot/releases/download/Internetupdate/RakibOnline-latest.apk",
   "changelog_bn": [
-    "• Telegram Bot 429 Fix: রেট লিমিটে retry_after অনুযায়ী ওয়েট, লোকাল রিট্রাই/কিউ ও নিরাপদ সেন্ডিং",
-    "• Speed Test UI Fix: Speed Test পপআপ বন্ধের পর মেনু/বাটন আটকে যাওয়ার বাগ ফিক্স",
-    "• Profile Menu Cleanup: মেনু থেকে Start New Month Cycle বাদ ও Settings & Tools-এর ভার্সন সরানো",
-    "• About Apps Screen: প্রোফাইল মেনুতে About Apps যুক্ত, ভার্সন/আপডেট তথ্য ও নিচে Developed by Al-Amin",
-    "• Billing Cycle 5s Hold Delete: RAKIB প্রোফাইলে খোলা মাসের তালিকা ও ৫ সেকেন্ড হোল্ডে পুরনো মাস ডিলিট",
-    "• Due Button Restriction: পেমেন্ট অপশনের Due বাটন শুধু RAKIB প্রোফাইলে সীমাবদ্ধ",
-    "• Payment Log Rename: 1-Month Payment Log & Calendar-এর নাম পরিবর্তন করে Payment Log",
-    "• Widget Tap Refresh: Today Paid উইজেটের যেকোনো জায়গায় ট্যাপে অ্যাপ না খুলে উইজেট রিফ্রেশ",
-    "• Rolling 6-Month Auto-Delete: প্রকৃত দিনসীমা (~১৮০–১৮৪ দিন) পার হলে ধাপে ধাপে হিস্ট্রি অটো-ডিলিট",
-    "• Delete Approval & 3-Day Auto-Delete: সোলেমান, রাতুল ও কাস্টম প্রোফাইলের ডিলিট রিকোয়েস্টে RAKIB-এর Yes/No অনুমোদন, ৩ দিনে অটো-ডিলিট ও ৩০ দিনে রিস্টোর",
-    "• Smart Auto-Lock Timer: স্ক্রিন টাচ বা ইন্টারঅ্যাকশনে ১ মিনিটের Auto-Lock টাইমার রিসেট ফিক্স",
-    "• Avatar 7-Day Cooldown: প্রোফাইল ছবি সেটে ৭ দিন ক্যামেরা হাইড ও নতুন ছবিতে পুরনো ছবি অটো-ডিলিট",
-    "• QR Scanner & Auto-Replace: RAKIB প্রোফাইলে স্ক্যানারে অরিজিনাল QR জেনারেট ও স্টোরেজ সাশ্রয়ে অটো-রিপ্লেস"
+    "• Core Integrity: সব হিসাব, অ্যামাউন্ট, কোয়ান্টিটি ও ডেট শতভাগ নির্ভুল রাখা",
+    "• Cycle Delete Sync: RAKIB-এ ৫ সেকেন্ড হোল্ডে সাইকেল ডিলিটে অন্য প্রোফাইলেও রিমুভ",
+    "• Cycle Card Scope: Monthly Billing Cycle কার্ড শুধু RAKIB প্রোফাইলে সীমাবদ্ধ",
+    "• Delete & 30-Day Restore: রিকোয়েস্টে কার্ড হাইড, Yes/No অনুমোদন, ৩ দিনে ডিলিট ও ৩০ দিনে রিস্টোর",
+    "• Custom Profile & Erase: Own Business-এ স্থানান্তর, PIN + Layer 2 লগইন, পুশ-নেম/পিন ও ৫ সেকেন্ড হোল্ডে Erase",
+    "• Old IP Auto-Delete: রিসাইকেল বিনের পুরনো IP নতুন গ্রাহকে দিলে পুরনো এন্ট্রি অটো-ডিলিট",
+    "• Combined Widget: বামে ঘড়ি ও ডানে Today Paid; টাচে অ্যাপ না খুলে শুধু রিফ্রেশ",
+    "• Cash vs Card (MFS): ডিফল্ট Cash; ২ মিনিট QR, MFS SMS চেক, অটো-ফিল/বেল বা রিজেক্টে DUE ফেরত",
+    "• Bell Sound Toggle: Appearance & Language থেকে বেল নোটিফিকেশনের সাউন্ড On/Off"
   ]
 }
