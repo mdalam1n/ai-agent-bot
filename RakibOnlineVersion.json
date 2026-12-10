@@ -1,17 +1,11 @@
 {
-  "version_name": "8.4.3",
-  "version_code": 31,
+  "version_name": "8.4.4",
+  "version_code": 32,
   "force_update": false,
   "download_url": "https://github.com/mdalam1n/ai-agent-bot/releases/download/Internetupdate/RakibOnline-latest.apk",
   "changelog_bn": [
-    "• Core Integrity: সব হিসাব, অ্যামাউন্ট, কোয়ান্টিটি ও ডেট শতভাগ নির্ভুল রাখা",
-    "• Cycle Delete Sync: RAKIB-এ ৫ সেকেন্ড হোল্ডে সাইকেল ডিলিটে অন্য প্রোফাইলেও রিমুভ",
-    "• Cycle Card Scope: Monthly Billing Cycle কার্ড শুধু RAKIB প্রোফাইলে সীমাবদ্ধ",
-    "• Delete & 30-Day Restore: রিকোয়েস্টে কার্ড হাইড, Yes/No অনুমোদন, ৩ দিনে ডিলিট ও ৩০ দিনে রিস্টোর",
-    "• Custom Profile & Erase: Own Business-এ স্থানান্তর, PIN + Layer 2 লগইন, পুশ-নেম/পিন ও ৫ সেকেন্ড হোল্ডে Erase",
-    "• Old IP Auto-Delete: রিসাইকেল বিনের পুরনো IP নতুন গ্রাহকে দিলে পুরনো এন্ট্রি অটো-ডিলিট",
-    "• Combined Widget: বামে ঘড়ি ও ডানে Today Paid; টাচে অ্যাপ না খুলে শুধু রিফ্রেশ",
-    "• Cash vs Card (MFS): ডিফল্ট Cash; ২ মিনিট QR, MFS SMS চেক, অটো-ফিল/বেল বা রিজেক্টে DUE ফেরত",
-    "• Bell Sound Toggle: Appearance & Language থেকে বেল নোটিফিকেশনের সাউন্ড On/Off"
+    "• Stability & Monthly Logic: ক্র্যাশ ফিক্স; নতুন মাসে Paused/Follow-Up অপরিবর্তিত ও Add-এর নতুন ইউজার পরের মাসে মূল লিস্টে",
+    "• Summary Tab: ৬ মাসের হিসাব, টপ বার, সার্চ/ফিল্টার, হেডার হাইড ও ট্যাপে মাসভিত্তিক ব্রেকডাউন পপআপ",
+    "• Custom Profile & Push: সিরিয়াল সিঙ্ক, আলাদা Delete বাটন, সক্রিয় প্রোফাইলে পুশ ব্লক, রি-পুশ, দ্রুত ডিসকভারি ও লাইভ নাম এডিট"
   ]
 }
