@@ -1,11 +1,11 @@
 {
-  "version_name": "8.4.5",
-  "version_code": 33,
+  "version_name": "8.4.6",
+  "version_code": 34,
   "force_update": false,
   "download_url": "https://github.com/mdalam1n/ai-agent-bot/releases/download/Internetupdate/RakibOnline-latest.apk",
   "changelog_bn": [
-    "• Profile & Push Completion: কাস্টম প্রোফাইল লিস্ট, Delete দিয়ে সিরিয়াল ফ্রি, আনইনস্টল/নতুন ইন্সটলে একই নাম ও সিরিয়ালে রি-পুশ, সক্রিয় প্রোফাইলে পুশ ব্লক, হটস্পট ছাড়া দ্রুত ওয়াইফাই ডিসকভারি ও লগইন অবস্থায় নাম এডিট সিঙ্ক",
-    "• 1-Year Local-First Sync: ৬ মাসের বদলে ১ বছরের (চলতি মাস + ১১ মাস) ক্লাউড ডেটা, প্রথম লগইনে লোকাল স্টোরেজে সংরক্ষণ, চলতি মাসে ২৪ ঘণ্টার অটো-সিঙ্ক এবং পুরোনো মাসের কার্ড এডিটে ঢোকার আগে লাইভ সার্ভার চেক ও সেভের পর সিঙ্ক",
-    "• Summary AMOUNT & Prior Dues: Summary ট্যাবে মাসিক AMOUNT ডাবল না হয়ে নির্ধারিত অ্যামাউন্ট থাকা, ১২ মাসের আগের (১৩+ মাস) বকেয়া সংরক্ষণ, টপ কার্ডে ইন-প্লেস টগল ও ব্রেকডাউনে আলাদা Prior / Older Due (12m+) লাইন"
+    "• Custom Profile Lock & Permissions: কাস্টম প্রোফাইলধারীদের নিজের নাম এডিট লক এবং রাকিব প্রোফাইলে কাস্টম প্রোফাইলের নামের ট্যাপে পার্মিসন টগল পপআপ ও সিঙ্ক",
+    "• Auto-Serial, Fast Push & UI Cleanup: Serial Number বক্স বাদ দিয়ে ক্লাউড সিঙ্কে অটো-সিরিয়াল, দ্রুত ইউজারনেম/পিন পুশ ও রিসিভ, Delete-কে Erase-এর সাথে মার্জ করে ডিলিট কনফার্মেশন, নামের লাইনে ছোট Re-Push/Change PIN/Erase বাটন এবং Wi-Fi সার্চ বক্স রিমুভ",
+    "• Clock + Paid Widget Overhaul: বাকি সব উইজেট বাদ দিয়ে শুধু Rakib Online • Clock + Paid উইজেট রাখা, ব্যাকগ্রাউন্ড পুরোপুরি ট্রান্সপারেন্ট করা এবং ক্লকের ফন্ট সাইজ প্রায় ডাবল বড় করা"
   ]
 }
