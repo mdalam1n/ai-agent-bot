@@ -1,11 +1,11 @@
 {
-  "version_name": "8.4.6",
-  "version_code": 34,
+  "version_name": "8.4.7",
+  "version_code": 35,
   "force_update": false,
   "download_url": "https://github.com/mdalam1n/ai-agent-bot/releases/download/Internetupdate/RakibOnline-latest.apk",
   "changelog_bn": [
-    "• Custom Profile Lock & Permissions: কাস্টম প্রোফাইলধারীদের নিজের নাম এডিট লক এবং রাকিব প্রোফাইলে কাস্টম প্রোফাইলের নামের ট্যাপে পার্মিসন টগল পপআপ ও সিঙ্ক",
-    "• Auto-Serial, Fast Push & UI Cleanup: Serial Number বক্স বাদ দিয়ে ক্লাউড সিঙ্কে অটো-সিরিয়াল, দ্রুত ইউজারনেম/পিন পুশ ও রিসিভ, Delete-কে Erase-এর সাথে মার্জ করে ডিলিট কনফার্মেশন, নামের লাইনে ছোট Re-Push/Change PIN/Erase বাটন এবং Wi-Fi সার্চ বক্স রিমুভ",
-    "• Clock + Paid Widget Overhaul: বাকি সব উইজেট বাদ দিয়ে শুধু Rakib Online • Clock + Paid উইজেট রাখা, ব্যাকগ্রাউন্ড পুরোপুরি ট্রান্সপারেন্ট করা এবং ক্লকের ফন্ট সাইজ প্রায় ডাবল বড় করা"
+    "• Lobby Monthly Col. & Name Split: লবি সামারি বারে Connections-এর বদলে চলতি মাসের কালেকশন সংখ্যা (Monthly Col.) ও লং প্রেসে মোট টাকা, এবং নতুন কাস্টমার ও Details-এ এক লাইনে ছোট First Name (সর্বোচ্চ ১২) ও Surname (সর্বোচ্চ ৮) বক্স—কার্ডে স্পেসসহ দুই নাম এবং SMS-এ শুধু First Name",
+    "• Summary AMOUNT & Accounting Fix: Summary ট্যাবে গ্রাহকের মাসিক AMOUNT স্থির ও লক রাখা এবং স্ট্যাটাস বারে Payable, Collected ও Remaining = Payable - Collected-এর নিখুঁত হিসাব",
+    "• Navigation & Changelog Cleanup: ব্যাক বাটনে ডাবল-ট্যাপে কালো স্ক্রিন আসার বাগ ফিক্স এবং About Apps-এ পুরোনো ভার্সনগুলোর লিস্ট বাদ দিয়ে শুধু বর্তমান ভার্সনের আপডেট তালিকা রাখা"
   ]
 }
