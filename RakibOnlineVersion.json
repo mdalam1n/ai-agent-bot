@@ -1,11 +1,12 @@
 {
-  "version_name": "8.4.7",
-  "version_code": 35,
+  "version_name": "8.4.8",
+  "version_code": 36,
   "force_update": false,
   "download_url": "https://github.com/mdalam1n/ai-agent-bot/releases/download/Internetupdate/RakibOnline-latest.apk",
   "changelog_bn": [
-    "• Lobby Monthly Col. & Name Split: লবি সামারি বারে Connections-এর বদলে চলতি মাসের কালেকশন সংখ্যা (Monthly Col.) ও লং প্রেসে মোট টাকা, এবং নতুন কাস্টমার ও Details-এ এক লাইনে ছোট First Name (সর্বোচ্চ ১২) ও Surname (সর্বোচ্চ ৮) বক্স—কার্ডে স্পেসসহ দুই নাম এবং SMS-এ শুধু First Name",
-    "• Summary AMOUNT & Accounting Fix: Summary ট্যাবে গ্রাহকের মাসিক AMOUNT স্থির ও লক রাখা এবং স্ট্যাটাস বারে Payable, Collected ও Remaining = Payable - Collected-এর নিখুঁত হিসাব",
-    "• Navigation & Changelog Cleanup: ব্যাক বাটনে ডাবল-ট্যাপে কালো স্ক্রিন আসার বাগ ফিক্স এবং About Apps-এ পুরোনো ভার্সনগুলোর লিস্ট বাদ দিয়ে শুধু বর্তমান ভার্সনের আপডেট তালিকা রাখা"
+    "• Month-Separated Dues & Advance Adjustment: মাসগুলো সেপারেট রেখে কোনো মাসের বকেয়া পরের মাসে ডাবল না করা এবং নতুন মাসে আগের মাসের ট্যাব থেকে বকেয়ার পেমেন্ট নেওয়ার ব্যবস্থা; পাশাপাশি আংশিক বা পূর্ণ অ্যাডভান্স পেমেন্ট পরবর্তী নতুন মাসের বিলের সাথে অটো-অ্যাডজাস্ট হয়ে PAID ও DUE আপডেট করা",
+    "• Lobby AMOUNT Lock & Monthly Col. Layout: কাস্টমার কার্ডে নির্ধারিত মাসিক AMOUNT লক রাখা এবং লবি সামারি বারে Monthly Col. কলামটি Collected-এর পরে সরিয়ে এর ভ্যালুর রঙ নীল করা",
+    "• Own Business Sandbox, Photo Lock & Delete Guard: সোলাইমান বা অন্য জেনারেল প্রোফাইলে Own Business খুললে রাকিবের প্রোফাইলে চলে যাওয়া বা পাসওয়ার্ড চাওয়ার বাগ ফিক্স করে Rakib, Solayman ও Ratul-এর আলাদা স্যান্ডবক্স ও ফায়ারবেস সিঙ্ক; অ্যাপ আপডেটেও ৭ দিনের প্রোফাইল ফটো লক রিসেট না হওয়া; এবং Due বা Advance থাকলে ক্লিয়ার না করা পর্যন্ত Delete Customer ব্লক রাখা",
+    "• Compact Rounded Input UI: First Name ও Surname বক্সের মতো নতুন গ্রাহক, ডিটেইলস, পেমেন্ট ও অন্যান্য ফর্মের বড় ইনপুট বক্সগুলোকে ছোট, মিনিমাল ও রাউন্ডেড স্টাইলে সাজানো"
   ]
 }
