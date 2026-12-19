@@ -1,9 +1,13 @@
 {
-  "version_name": "8.4.9",
-  "version_code": 37,
+  "version_name": "8.5.0",
+  "version_code": 38,
   "force_update": false,
   "download_url": "https://github.com/mdalam1n/ai-agent-bot/releases/download/Internetupdate/RakibOnline-latest.apk",
   "changelog_bn": [
+    "• Receipt First Name Only: পেমেন্ট রিসিপ্ট ইমেজে শুধু First Name দেখানোর আপডেট (সাধারণ প্রোফাইল ও Own Business স্যান্ডবক্স—উভয় ক্ষেত্রেই)",
+    "• Own Business QR Icon & Isolation: Own Business অপারেটর প্রোফাইল কার্ডে QR কোড আইকন যুক্ত করা এবং প্রোফাইল ও স্যান্ডবক্স অনুযায়ী Banking QR সম্পূর্ণ আলাদা রাখা",
+    "• RAKIB Last Seen: RAKIB প্রোফাইলে কাস্টম প্রোফাইলের Active লাইনে শেষ অনলাইনের সময় (Last Seen) দেখানোর সুবিধা",
+    "• Invisible Sandbox Push Scoping: UI স্ট্রাকচার অপরিবর্তিত রেখে RAKIB ও Own Business থেকে কাস্টম প্রোফাইল পুশ করার সময় ভেতরে ভেতরে স্যান্ডবক্স/ওনার স্কোপ মেটাডেটা সংযুক্ত করা",
     "• About Apps on Profile Selector: অ্যাপ ইন্সটল করার পর প্রোফাইল সিলেক্টর পেইজ থেকেই সরাসরি About Apps অপশন পাওয়ার সুবিধা, যাতে ইউজাররা অ্যাপ সম্পর্কে জানতে ও আপডেট করতে পারেন এবং About Apps-এর ভেতরের বিদ্যমান সব তথ্য ও ফ্লো অপরিবর্তিত থাকে"
   ]
 }
