@@ -1,9 +1,12 @@
 {
-  "version_name": "8.5.0",
-  "version_code": 38,
+  "version_name": "8.5.1",
+  "version_code": 39,
   "force_update": false,
   "download_url": "https://github.com/mdalam1n/ai-agent-bot/releases/download/Internetupdate/RakibOnline-latest.apk",
   "changelog_bn": [
+    "• Simple List View: Settings & Tools-এ ডিফল্টভাবে Off থাকা Simple List টগল যুক্ত করা; অন করলে কাস্টমার কার্ডের বদলে এক-লাইনের লিস্ট ভিউ আসবে (Tap-এ পেমেন্ট, Tap & Hold-এ ডিটেইলস)",
+    "• All Areas Long-Press Modal: All Areas চিপের ড্রপডাউন আচরণ সরিয়ে Tap-এ সাধারণ ফিল্টার এবং Tap & Hold-এ Area সিলেক্টর ও Add/Manage মডেল যুক্ত করা",
+    "• Input Validation & Numeric Keypads: Add New Subscriber ও Customer Details স্ক্রিনে First Name নিয়ম (প্রথম ৩ অক্ষরের আগে স্পেস নয়, সর্বোচ্চ ১ স্পেস, শুধু A-Z, ., -, :), বৈধ বাংলাদেশি ফোন নম্বর এবং Phone, IP ও Amount ফিল্ডে সরাসরি নিউমেরিক কিপ্যাড",
     "• Receipt First Name Only: পেমেন্ট রিসিপ্ট ইমেজে শুধু First Name দেখানোর আপডেট (সাধারণ প্রোফাইল ও Own Business স্যান্ডবক্স—উভয় ক্ষেত্রেই)",
     "• Own Business QR Icon & Isolation: Own Business অপারেটর প্রোফাইল কার্ডে QR কোড আইকন যুক্ত করা এবং প্রোফাইল ও স্যান্ডবক্স অনুযায়ী Banking QR সম্পূর্ণ আলাদা রাখা",
     "• RAKIB Last Seen: RAKIB প্রোফাইলে কাস্টম প্রোফাইলের Active লাইনে শেষ অনলাইনের সময় (Last Seen) দেখানোর সুবিধা",
