@@ -1,18 +1,11 @@
 {
-  "version_name": "8.5.2",
-  "version_code": 40,
+  "version_name": "8.5.3",
+  "version_code": 41,
   "force_update": false,
   "download_url": "https://github.com/mdalam1n/ai-agent-bot/releases/download/Internetupdate/RakibOnline-latest.apk",
   "changelog_bn": [
-    "• Weather Header: ব্যাকগ্রাউন্ডে BD ওয়েদারে হেডার গ্রেডিয়েন্ট অটো-আপডেট",
-    "• Logo Header: সমান সাইজের RakibOnline স্টিকার লোগো যুক্ত",
-    "• Simple List View: Settings-এ টগল; Tap-এ পেমেন্ট, Hold-এ ডিটেইলস",
-    "• All Areas Modal: Tap-এ ফিল্টার, Hold-এ Area সিলেক্টর ও ম্যানেজ",
-    "• Input Validation: First Name, BD নম্বর ও নিউমেরিক কিপ্যাড আপডেট",
-    "• Receipt Name: রিসিপ্টে শুধু First Name (সাধারণ ও Sandbox)",
-    "• Sandbox QR: Own Business-এ QR আইকন ও আলাদা Banking QR",
-    "• RAKIB Last Seen: Active লাইনে কাস্টম প্রোফাইলের Last Seen",
-    "• Push Scoping: RAKIB ও Own Business-এ স্যান্ডবক্স মেটাডেটা সিঙ্ক",
-    "• About Apps: Profile Selector থেকেই সরাসরি About Apps ও আপডেট"
+    "• Phone Preset: নতুন কাস্টমারের ফোনে +8801 প্রিসেট ও ভ্যালিডেশন আপডেট",
+    "• Summary Cards: Payable, Collected, Remaining ও Monthly Col. হিসাব ও লং-প্রেস ভিউ ফিক্স",
+    "• Cloud Sync: সব প্রোফাইলে দ্রুত রিয়েলটাইম সিঙ্ক ও হিসাবের সামঞ্জস্য"
   ]
 }
