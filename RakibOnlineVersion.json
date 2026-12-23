@@ -1,11 +1,13 @@
 {
-  "version_name": "8.5.3",
-  "version_code": 41,
+  "version_name": "8.5.4",
+  "version_code": 42,
   "force_update": false,
   "download_url": "https://github.com/mdalam1n/ai-agent-bot/releases/download/Internetupdate/RakibOnline-latest.apk",
   "changelog_bn": [
-    "• Phone Preset: নতুন কাস্টমারের ফোনে +8801 প্রিসেট ও ভ্যালিডেশন আপডেট",
-    "• Summary Cards: Payable, Collected, Remaining ও Monthly Col. হিসাব ও লং-প্রেস ভিউ ফিক্স",
-    "• Cloud Sync: সব প্রোফাইলে দ্রুত রিয়েলটাইম সিঙ্ক ও হিসাবের সামঞ্জস্য"
+    "• Bill Persistence: নতুন গ্রাহক যোগ করলে মাসিক বিল (Amount) সঠিকভাবে সংরক্ষণ ও প্রদর্শন (৳0 রিসেট ফিক্স)",
+    "• Collections Label: সামারি বারে Monthly Col. নাম পরিবর্তন করে Collections করা হয়েছে",
+    "• Area Menu Cleanup: All Areas লং-প্রেসে এরিয়া লিস্ট, Add ও Manage; বার থেকে বাড়তি বাটন অপসারণ",
+    "• Custom Display Name: Add Subscriber হেডারে CUSTOM_5-এর বদলে কনফিগার করা নাম প্রদর্শন",
+    "• Login Avatar Sync: লগইন স্ক্রিনে অপারেটর/কাস্টম ইউজারের সিঙ্ক হওয়া প্রোফাইল ছবি প্রদর্শন"
   ]
 }
