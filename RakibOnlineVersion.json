@@ -1,13 +1,10 @@
 {
-  "version_name": "8.5.4",
-  "version_code": 42,
+  "version_name": "8.5.5",
+  "version_code": 43,
   "force_update": false,
   "download_url": "https://github.com/mdalam1n/ai-agent-bot/releases/download/Internetupdate/RakibOnline-latest.apk",
   "changelog_bn": [
-    "• Bill Persistence: নতুন গ্রাহক যোগ করলে মাসিক বিল (Amount) সঠিকভাবে সংরক্ষণ ও প্রদর্শন (৳0 রিসেট ফিক্স)",
-    "• Collections Label: সামারি বারে Monthly Col. নাম পরিবর্তন করে Collections করা হয়েছে",
-    "• Area Menu Cleanup: All Areas লং-প্রেসে এরিয়া লিস্ট, Add ও Manage; বার থেকে বাড়তি বাটন অপসারণ",
-    "• Custom Display Name: Add Subscriber হেডারে CUSTOM_5-এর বদলে কনফিগার করা নাম প্রদর্শন",
-    "• Login Avatar Sync: লগইন স্ক্রিনে অপারেটর/কাস্টম ইউজারের সিঙ্ক হওয়া প্রোফাইল ছবি প্রদর্শন"
+    "• Bottom Search Bar Toggle: Settings & Tools-এ টগল (ডিফল্ট OFF); ON হলে বটমে রিভার্সড ক্রমে সার্চ ও অ্যাকশন বার",
+    "• Liquid Glass & Auto-Hide: iPhone Liquid Glass ব্যাকগ্রাউন্ড এবং স্ক্রলে অটো-হাইড ও থামলে আবার শো"
   ]
 }
