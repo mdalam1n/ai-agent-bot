@@ -1,10 +1,9 @@
 {
-  "version_name": "8.5.5",
-  "version_code": 43,
+  "version_name": "8.5.6",
+  "version_code": 44,
   "force_update": false,
   "download_url": "https://github.com/mdalam1n/ai-agent-bot/releases/download/Internetupdate/RakibOnline-latest.apk",
   "changelog_bn": [
-    "• Bottom Search Bar Toggle: Settings & Tools-এ টগল (ডিফল্ট OFF); ON হলে বটমে রিভার্সড ক্রমে সার্চ ও অ্যাকশন বার",
-    "• Liquid Glass & Auto-Hide: iPhone Liquid Glass ব্যাকগ্রাউন্ড এবং স্ক্রলে অটো-হাইড ও থামলে আবার শো"
+    "• Always-On Display: Settings-এ টগল (স্ক্রিন অন থাকবে, ১ মিনিটে Lock Mode বাতিল; UI অপরিবর্তিত)"
   ]
 }
